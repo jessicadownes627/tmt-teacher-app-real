@@ -1,0 +1,42 @@
+export const fallbackHeadlines = [
+  {
+    source: 'First Five',
+    title: 'Short brain breaks can help students refocus',
+    link: '',
+    displayDate: '',
+    sourceType: 'fallback',
+    isFallback: true,
+  },
+  {
+    source: 'First Five',
+    title: 'New tools are helping clean plastic from water',
+    link: '',
+    displayDate: '',
+    sourceType: 'fallback',
+    isFallback: true,
+  },
+  {
+    source: 'First Five',
+    title: 'AI tools are changing how people write',
+    link: '',
+    displayDate: '',
+    sourceType: 'fallback',
+    isFallback: true,
+  },
+  {
+    source: 'First Five',
+    title: 'Teams are using replay to practice in new ways',
+    link: '',
+    displayDate: '',
+    sourceType: 'fallback',
+    isFallback: true,
+  },
+  {
+    source: 'First Five',
+    title: 'Popular shows can shape what people wear and share',
+    link: '',
+    displayDate: '',
+    sourceType: 'fallback',
+    isFallback: true,
+  },
+]
